@@ -1,0 +1,58 @@
+PRODUCTS = [
+    {
+        "id": 1,
+        "name": "Ноутбук Lenovo IdeaPad Slim 3 15IRH10",
+        "category": "Ноутбуки",
+        "price": 28999,
+        "stock": 5,
+    },
+    {
+        "id": 2,
+        "name": "Ноутбук ASUS VivoBook 15 X1504ZA",
+        "category": "Ноутбуки",
+        "price": 24499,
+        "stock": 3,
+    },
+    {
+        "id": 3,
+        "name": "Ноутбук Acer Aspire 5 A515-58M",
+        "category": "Ноутбуки",
+        "price": 26999,
+        "stock": 0,
+    },
+    {
+        "id": 4,
+        "name": "Миша Logitech M185 Wireless",
+        "category": "Аксесуари",
+        "price": 549,
+        "stock": 50,
+    },
+    {
+        "id": 5,
+        "name": "Навушники Sony WH-CH520",
+        "category": "Аудіо",
+        "price": 2199,
+        "stock": 12,
+    },
+    {
+        "id": 6,
+        "name": 'Монітор Samsung 24" S24C310',
+        "category": "Монітори",
+        "price": 4999,
+        "stock": 7,
+    },
+    {
+        "id": 7,
+        "name": "Клавіатура Logitech K120",
+        "category": "Аксесуари",
+        "price": 499,
+        "stock": 30,
+    },
+    {
+        "id": 8,
+        "name": "Смартфон Samsung Galaxy A35 8/256GB",
+        "category": "Смартфони",
+        "price": 13999,
+        "stock": 9,
+    },
+]
